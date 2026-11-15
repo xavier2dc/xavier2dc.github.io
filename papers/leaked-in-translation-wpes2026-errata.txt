@@ -1,0 +1,2 @@
+- p7 "Also, a form on Marktplaats uses a rich-text editor implemented as a <div> with contenteditable="true", which content is fully captured for translation *by all tools*"; should read: "by all tools except Edge".
+- p8, Figure 6: "The textarea group includes its associated label" should read "The textarea group DOES NOT include its associated label".
